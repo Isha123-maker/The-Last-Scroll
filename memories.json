@@ -1,0 +1,1802 @@
+[
+  {
+    "id": 1,
+    "type": "tweet",
+    "content": "does anyone else remember when youtube had 5 stars instead of likes/dislikes? those were simpler times",
+    "author": "nostalgic_user_2008",
+    "year": 2008,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 2,
+    "type": "forum",
+    "content": "FIRST POST!! omg i'm so excited to be here. been lurking for months but finally made an account. this community seems amazing 💕",
+    "author": "newbie_dreams",
+    "year": 2005,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 3,
+    "type": "email",
+    "content": "my first email was xxdarkangel2003xx@yahoo.com and i thought i was SO cool. the x's made it edgy, you know?",
+    "author": "reformed_emo_kid",
+    "year": 2003,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 4,
+    "type": "meme",
+    "content": "ALL YOUR BASE ARE BELONG TO US - this meme literally broke the early internet and we all loved it",
+    "author": "meme_archaeologist",
+    "year": 2001,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 5,
+    "type": "blog",
+    "content": "logged into my livejournal for the first time in 10 years. my teenage angst posts are... wow. 'nobody understands my pain' with linkin park lyrics. peak 2006.",
+    "author": "millennial_cringe",
+    "year": 2006,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 6,
+    "type": "vine",
+    "content": "RIP Vine, you were perfect and they killed you. 6 seconds of pure creativity. now we have 60-second tiktoks that feel like movies",
+    "author": "vine_mourner",
+    "year": 2017,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 7,
+    "type": "forum",
+    "content": "remember when you had to actually LEARN html to make your myspace look good? <marquee> tags and glittery backgrounds everywhere",
+    "author": "html_survivor",
+    "year": 2007,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 8,
+    "type": "chat",
+    "content": "a/s/l? - three letters that defined a generation of internet kids. we were all 18/f/cali apparently",
+    "author": "chatroom_veteran",
+    "year": 2002,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 9,
+    "type": "forum",
+    "content": "Flash games were ART. newgrounds was our netflix. stick fight animations had better plots than most movies today",
+    "author": "flash_defender",
+    "year": 2004,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 10,
+    "type": "tweet",
+    "content": "when limewire gave your computer 47 viruses but you finally got that one song you wanted. worth it? absolutely.",
+    "author": "piracy_survivor",
+    "year": 2006,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 11,
+    "type": "forum",
+    "content": "Logging off AIM with an away message was an ART FORM. 'brb homework :-(' but really going to play runescape for 6 hours",
+    "author": "away_message_poet",
+    "year": 2005,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 12,
+    "type": "blog",
+    "content": "spent 3 hours customizing my tumblr theme just to change it again tomorrow. the aesthetic must be PERFECT",
+    "author": "tumblr_perfectionist",
+    "year": 2012,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 13,
+    "type": "meme",
+    "content": "ORLY? YA RLY! NO WAI! - owl memes were peak internet humor and you can't convince me otherwise",
+    "author": "owl_enthusiast",
+    "year": 2006,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 14,
+    "type": "forum",
+    "content": "The cake is a lie. This phrase defined gaming culture for a decade. Portal was a masterpiece.",
+    "author": "aperture_scientist",
+    "year": 2007,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 15,
+    "type": "chat",
+    "content": "MSN Messenger nudges were either flirting or pure annoyance. No in between. *nudge* *nudge* *nudge*",
+    "author": "nudge_victim",
+    "year": 2004,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 16,
+    "type": "email",
+    "content": "Forward this email to 10 friends or bad luck for 7 years! - and we actually did it because what if it was real???",
+    "author": "chain_letter_believer",
+    "year": 2003,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 17,
+    "type": "forum",
+    "content": "Firefox with 47 toolbars installed because every website wanted you to install their toolbar. How did we browse anything?",
+    "author": "toolbar_collector",
+    "year": 2008,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 18,
+    "type": "blog",
+    "content": "Dear diary, today I found out my crush liked my facebook status from 2 years ago. Does this mean something??? - livejournal entry",
+    "author": "hopeless_romantic_2009",
+    "year": 2009,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 19,
+    "type": "meme",
+    "content": "I can has cheezburger? - lolcats taught us that broken english + cute animals = internet gold",
+    "author": "lolcat_historian",
+    "year": 2007,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 20,
+    "type": "forum",
+    "content": "Digg was supposed to be the front page of the internet. Then v4 happened and we all fled to reddit. RIP digg.",
+    "author": "digg_refugee",
+    "year": 2010,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 21,
+    "type": "tweet",
+    "content": "When Twitter was just 'what are you doing?' not 'what's happening?' Different energy. Simpler times.",
+    "author": "twitter_historian",
+    "year": 2009,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 22,
+    "type": "forum",
+    "content": "FIRST! - getting first comment was the highest honor on early internet. Now it's just spam bots.",
+    "author": "first_comment_legend",
+    "year": 2005,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 23,
+    "type": "blog",
+    "content": "Friendster -> Myspace -> Facebook -> Instagram -> TikTok. We've been through so many digital homes.",
+    "author": "social_media_nomad",
+    "year": 2020,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 24,
+    "type": "meme",
+    "content": "Dancing baby gif. Ally McBeal. The first viral internet sensation. Before we even knew what viral meant.",
+    "author": "gif_pioneer",
+    "year": 1996,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 25,
+    "type": "forum",
+    "content": "'This video is not available in your country' - the phrase that taught us about VPNs",
+    "author": "geo_blocked_soul",
+    "year": 2011,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 26,
+    "type": "chat",
+    "content": "'brb' meant 5 minutes. 'g2g' meant right now. 'ttyl' meant see you tomorrow. AIM had its own language.",
+    "author": "aim_linguist",
+    "year": 2004,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 27,
+    "type": "forum",
+    "content": "Remember when Wikipedia wasn't allowed as a source because 'anyone can edit it'? Now it's more reliable than most news.",
+    "author": "wikipedia_defender",
+    "year": 2008,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 28,
+    "type": "blog",
+    "content": "Collecting music on your iPod was an identity. Your taste defined you. Now it's all algorithmic recommendations.",
+    "author": "ipod_curator",
+    "year": 2006,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 29,
+    "type": "meme",
+    "content": "Rickrolling was peak internet trolling. Pure, harmless chaos. We'll never gonna give that up.",
+    "author": "rickroll_veteran",
+    "year": 2008,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 30,
+    "type": "forum",
+    "content": "'Have you tried turning it off and on again?' - IT Crowd was documentary, not comedy",
+    "author": "tech_support_survivor",
+    "year": 2007,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 31,
+    "type": "blog",
+    "content": "Internet Explorer 6 was the devil but we all used it anyway. Those were dark times for web development.",
+    "author": "css_nightmare_survivor",
+    "year": 2005,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 32,
+    "type": "meme",
+    "content": "LEEROY JENKINS! This moment broke World of Warcraft and defined gaming forever. Pure chaos.",
+    "author": "raid_historian",
+    "year": 2005,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 33,
+    "type": "forum",
+    "content": "Netscape Navigator vs Internet Explorer. The first browser war. Simpler times when the web was wild.",
+    "author": "browser_war_veteran",
+    "year": 1999,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 34,
+    "type": "chat",
+    "content": "ICQ number was your digital identity. Mine was 8 digits. If you had 6 digits, you were internet royalty.",
+    "author": "icq_elder",
+    "year": 2001,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 35,
+    "type": "forum",
+    "content": "'This page best viewed in Netscape 4.0 at 800x600' - web standards were just suggestions back then",
+    "author": "resolution_rebel",
+    "year": 1998,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 36,
+    "type": "email",
+    "content": "You've got mail! That AOL notification was pure dopamine. Dial-up internet made every email precious.",
+    "author": "dialup_nostalgic",
+    "year": 2000,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 37,
+    "type": "blog",
+    "content": "Geocities websites with spinning gifs, under construction signs, and visitor counters. Peak web design.",
+    "author": "geocities_architect",
+    "year": 2002,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 38,
+    "type": "meme",
+    "content": "Badger badger badger mushroom mushroom! This song haunted our brains for years. No escape.",
+    "author": "badger_victim",
+    "year": 2003,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 39,
+    "type": "forum",
+    "content": "eBaum's World was where memes went to die. Stolen content empire but we loved it anyway.",
+    "author": "ebaums_survivor",
+    "year": 2004,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 40,
+    "type": "chat",
+    "content": "Yahoo Messenger chat rooms were the wild west. A/S/L was just the beginning of the chaos.",
+    "author": "yahoo_chat_veteran",
+    "year": 2003,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 41,
+    "type": "blog",
+    "content": "Xanga was where we posted song lyrics and thought we were poets. The cringe was real but beautiful.",
+    "author": "xanga_poet",
+    "year": 2005,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 42,
+    "type": "forum",
+    "content": "'Error 404: Page Not Found' - this phrase defined early internet frustration. Links died daily.",
+    "author": "broken_link_mourner",
+    "year": 2001,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 43,
+    "type": "meme",
+    "content": "Hampster Dance was hypnotic nightmare fuel. Once you heard it, it never left your brain.",
+    "author": "hampster_trauma_survivor",
+    "year": 1999,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 44,
+    "type": "forum",
+    "content": "Slashdot effect could kill any website. Getting mentioned there was death by traffic. RIP servers.",
+    "author": "slashdot_victim",
+    "year": 2002,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 45,
+    "type": "tweet",
+    "content": "When 'going viral' meant your computer had a virus, not your content was popular. Different times.",
+    "author": "viral_confusion",
+    "year": 2004,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 46,
+    "type": "blog",
+    "content": "Waiting 5 minutes for a single photo to load on dial-up. Made every image precious. Patience was everything.",
+    "author": "dialup_monk",
+    "year": 2001,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 47,
+    "type": "forum",
+    "content": "YTMND created the first meme culture. You're the man now dog! Random was an art form.",
+    "author": "ytmnd_archaeologist",
+    "year": 2004,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 48,
+    "type": "chat",
+    "content": "'Mom hang up the phone I'm using the internet!' - dial-up struggles were real family drama.",
+    "author": "dialup_family_survivor",
+    "year": 2002,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 49,
+    "type": "meme",
+    "content": "Zombo.com: You can do anything at Zombo.com. The most mysterious website ever created.",
+    "author": "zombo_philosopher",
+    "year": 2001,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 50,
+    "type": "forum",
+    "content": "Something Awful forums spawned the internet's best and worst content. Goons ruled the early web.",
+    "author": "something_awful_goon",
+    "year": 2003,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 51,
+    "type": "forum",
+    "content": "Downloading one song took 3 hours and filled your entire hard drive. But that one song was worth it.",
+    "author": "mp3_hoarder",
+    "year": 2000,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 52,
+    "type": "blog",
+    "content": "XKCD explained the internet better than any textbook. 'There's someone else on this ride with me.'",
+    "author": "xkcd_philosopher",
+    "year": 2008,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 53,
+    "type": "meme",
+    "content": "Keyboard cat was our first viral star. No script, no marketing, just pure feline internet magic.",
+    "author": "keyboard_cat_fan",
+    "year": 2007,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 54,
+    "type": "chat",
+    "content": "Emoticons were our first language. <3 meant love, :) meant happiness, and :'( meant real emotion.",
+    "author": "emoticon_linguist",
+    "year": 1999,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 55,
+    "type": "forum",
+    "content": "The blue screen of death was our nemesis. We'd lost hours of work but somehow kept going back.",
+    "author": "bsod_survivor",
+    "year": 2003,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 56,
+    "type": "tweet",
+    "content": "When hashtags were just pound signs to us. Then Chris Messina changed everything. #blessed",
+    "author": "hashtag_historian",
+    "year": 2007,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 57,
+    "type": "email",
+    "content": "Hotmail gave us 2MB of storage. We fought wars over those precious megabytes. Attachment size mattered.",
+    "author": "hotmail_hoarder",
+    "year": 1999,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 58,
+    "type": "blog",
+    "content": "MySpace bullet points were an art form. • ♥♥♥ • Music lover • No haters! • Customize or die.",
+    "author": "myspace_artist",
+    "year": 2006,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 59,
+    "type": "meme",
+    "content": "Chuck Norris facts were our daily dose of absurdity. 'Chuck Norris can divide by zero.' Pure genius.",
+    "author": "chuck_norris_truther",
+    "year": 2005,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 60,
+    "type": "forum",
+    "content": "BBS systems were the internet before the internet. Dialing into local boards at 2400 baud. Magic.",
+    "author": "bbs_pioneer",
+    "year": 1992,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 61,
+    "type": "chat",
+    "content": "AOL Instant Messenger away messages were poetry. 'Gone for pizza. Back in 15 minutes or never.'",
+    "author": "away_message_poet",
+    "year": 2001,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 62,
+    "type": "forum",
+    "content": "The F5 key was our most pressed button. Refreshing for that perfect eBay auction or new message.",
+    "author": "refresh_addict",
+    "year": 2004,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 63,
+    "type": "blog",
+    "content": "LiveJournal was where we bled our souls. Private entries with password protection from mom.",
+    "author": "livejournal_soul",
+    "year": 2003,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 64,
+    "type": "meme",
+    "content": "Success Kid was our eternal optimist. That sandcastle represented all our hopes and dreams.",
+    "author": "success_kid_fan",
+    "year": 2007,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 65,
+    "type": "forum",
+    "content": "Newsgroups were the Reddit of the 90s. alt. discussions could get weird but we read them all.",
+    "author": "newsgroup_explorer",
+    "year": 1995,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 66,
+    "type": "tweet",
+    "content": "When 140 characters felt limiting but now Twitter threads make us nostalgic for the brevity.",
+    "author": "tweet_brevity_fan",
+    "year": 2009,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 67,
+    "type": "email",
+    "content": "Email signatures with animated gifs were status symbols. The longer the signature, the cooler you were.",
+    "author": "email_signature_artist",
+    "year": 2002,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 68,
+    "type": "blog",
+    "content": "Blogspot URLs were our digital real estate. mylifein2008.blogspot.com was our memoir in progress.",
+    "author": "blogspot_blogger",
+    "year": 2005,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 69,
+    "type": "meme",
+    "content": "Grumpy Cat didn't ask for fame but gave us eternal sass. 'I had fun once, it was awful.'",
+    "author": "grumpy_cat_appreciator",
+    "year": 2012,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 70,
+    "type": "forum",
+    "content": "IRC channels were the dark corners of the internet. #random at 3am was where the real talk happened.",
+    "author": "irc_explorer",
+    "year": 1998,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 71,
+    "type": "chat",
+    "content": "Typing indicators were a source of anxiety. 'Soandso is typing...' for 10 minutes then silence.",
+    "author": "typing_anxiety",
+    "year": 2005,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 72,
+    "type": "forum",
+    "content": "Encarta was our first digital encyclopedia. When Microsoft gave up, we all panicked. RIP knowledge.",
+    "author": "encarta_mourner",
+    "year": 2009,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 73,
+    "type": "blog",
+    "content": "iGoogle was our personalized homepage. News, weather, and widgets all in one place. Google killed it.",
+    "author": "igoogle_nostalgic",
+    "year": 2008,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 74,
+    "type": "meme",
+    "content": "Doge was our collective inside joke. 'Wow. Such meme. Very internet. Much wow.' The grammar was perfect.",
+    "author": "doge_enthusiast",
+    "year": 2013,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 75,
+    "type": "forum",
+    "content": "The first webcam was pointed at a coffee pot at Cambridge. We've come so far but somehow lost our way.",
+    "author": "coffee_pot_historian",
+    "year": 1993,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 76,
+    "type": "tweet",
+    "content": "When Twitter was full of academics and journalists having real discussions. Before the algorithm.",
+    "author": "twitter_golden_age",
+    "year": 2008,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 77,
+    "type": "email",
+    "content": "Email forwards from grandma were our daily dose of misinformation. But we loved her anyway.",
+    "author": "grandma_forward",
+    "year": 2005,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 78,
+    "type": "blog",
+    "content": "Xanga layouts took hours to perfect. Customizing every pixel because your page was your identity.",
+    "author": "xanga_perfectionist",
+    "year": 2004,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 79,
+    "type": "meme",
+    "content": "Gangnam Style broke YouTube's view counter. We thought nothing could be more viral. We were wrong.",
+    "author": "gangnam_analyst",
+    "year": 2012,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 80,
+    "type": "forum",
+    "content": "4chan was where memes went to evolve. Some were beautiful, others were terrifying. All were weird.",
+    "author": "4chan_anthropologist",
+    "year": 2008,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 81,
+    "type": "chat",
+    "content": "AOL chat rooms were where we found our people. #teenagers at 2am was our therapy session.",
+    "author": "aol_chat_regular",
+    "year": 2000,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 82,
+    "type": "forum",
+    "content": "Downloading Netscape took 30 minutes and felt like Christmas. Installing it was a rite of passage.",
+    "author": "netscape_pioneer",
+    "year": 1996,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 83,
+    "type": "blog",
+    "content": "Blog comments were where debates happened. 500 comments on one post because we had nothing else.",
+    "author": "blog_commentator",
+    "year": 2006,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 84,
+    "type": "meme",
+    "content": "Hide the Pain Harold was our emotional support meme. Behind that smile was all of us.",
+    "author": "harold_empath",
+    "year": 2011,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 85,
+    "type": "forum",
+    "content": "Downloading Photoshop for the first time was like getting a superpower. Suddenly we were designers.",
+    "author": "photoshop_noob",
+    "year": 2002,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 86,
+    "type": "tweet",
+    "content": "When celebrities ignored Twitter and it was just us normal people talking about our cats. Simpler times.",
+    "author": "pre_celebrity_twitter",
+    "year": 2007,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 87,
+    "type": "email",
+    "content": "Emailing pictures meant attaching one at a time and waiting 10 minutes each. Albums were luxury.",
+    "author": "email_photo_album",
+    "year": 2001,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 88,
+    "type": "blog",
+    "content": "Blogrolls were how we discovered new blogs. A link to your favorite sites was the highest honor.",
+    "author": "blogroll_curator",
+    "year": 2005,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 89,
+    "type": "meme",
+    "content": "This is Fine Dog captured our entire existence. Coffee in hand, burning room, thumbs up. Relatable.",
+    "author": "fine_dog_philosopher",
+    "year": 2013,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 90,
+    "type": "forum",
+    "content": "Flickr was where we showed off our photography skills. 20 photos and we thought we were Ansel Adams.",
+    "author": "flickr_artist",
+    "year": 2006,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 91,
+    "type": "chat",
+    "content": "MSN Messenger display pictures were our personal billboards. Animated gifs were status symbols.",
+    "author": "msn_dp_artist",
+    "year": 2004,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 92,
+    "type": "forum",
+    "content": "The first popup blocker was a miracle from God. Finally, peace from casino ads and adult sites.",
+    "author": "popup_survivor",
+    "year": 2003,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 93,
+    "type": "blog",
+    "content": "Blog counters were our dopamine hits. 100 visitors felt like winning the lottery. We checked hourly.",
+    "author": "blog_counter_addict",
+    "year": 2004,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 94,
+    "type": "meme",
+    "content": "Drake Pointing memes started our obsession with reaction images. 'Yah' or 'Nah' became our language.",
+    "author": "drake_meme_historian",
+    "year": 2016,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 95,
+    "type": "forum",
+    "content": "eBay sniping was an art form. Bidding in the final 10 seconds was the only way to win anything.",
+    "author": "ebay_sniper",
+    "year": 2002,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 96,
+    "type": "tweet",
+    "content": "When Twitter bios had personality instead of SEO keywords. 'Professional napper' was a real job.",
+    "author": "twitter_bio_artist",
+    "year": 2009,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 97,
+    "type": "email",
+    "content": "Corporate email signatures with 15 phone numbers were intimidation tactics. Nobody had that many lines.",
+    "author": "corporate_email_analyst",
+    "year": 2005,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 98,
+    "type": "blog",
+    "content": "Blog post titles were clickbait before clickbait existed. 'You'll never believe what happened next' was an art form.",
+    "author": "blog_clickbait_artist",
+    "year": 2006,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 99,
+    "type": "meme",
+    "content": "Distracted Boyfriend was our relationship status. The meme was more honest than astrology.",
+    "author": "distracted_relationship",
+    "year": 2017,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 100,
+    "type": "forum",
+    "content": "Downloading Firefox was a political statement. We were rebels against Internet Explorer tyranny.",
+    "author": "firefox_rebel",
+    "year": 2004,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 101,
+    "type": "chat",
+    "content": "AIM screen names were our identities. xXNoobSlayerXx was intimidating until you realized they were 12.",
+    "author": "aim_identity_crisis",
+    "year": 2003,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 102,
+    "type": "forum",
+    "content": "The first time Google worked perfectly was magical. 'I'm feeling lucky' actually worked sometimes.",
+    "author": "google_magic_believer",
+    "year": 1999,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 103,
+    "type": "blog",
+    "content": "Blog post scheduling was a superpower. Posting at 3am while asleep made us seem mysterious.",
+    "author": "blog_time_wizard",
+    "year": 2007,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 104,
+    "type": "meme",
+    "content": "Two Buttons was our existential crisis. Red pill or blue pill. Left button or right button. Life choices.",
+    "author": "two_buttons_philosopher",
+    "year": 2014,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 105,
+    "type": "forum",
+    "content": "Downloading Kazaa was like playing Russian roulette. 5 viruses for 1 song but we did it anyway.",
+    "author": "kazaa_gambler",
+    "year": 2003,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 106,
+    "type": "tweet",
+    "content": "When Twitter was just updates from your actual friends. Not ads, not influencers, just real people.",
+    "author": "friend_twitter_days",
+    "year": 2008,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 107,
+    "type": "email",
+    "content": "Email jokes from coworkers were our office culture. 'Why did the chicken cross the road?' still worked.",
+    "author": "office_email_comedian",
+    "year": 2004,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 108,
+    "type": "blog",
+    "content": "Blog design templates were our fashion choices. Changing layouts monthly because we were indecisive.",
+    "author": "blog_fashion_victim",
+    "year": 2005,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 109,
+    "type": "meme",
+    "content": "Woman Yelling at Cat was our family dinner every night. The cat was always the reasonable one.",
+    "author": "family_dinner_memer",
+    "year": 2019,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 110,
+    "type": "forum",
+    "content": "Downloading WinAmp was essential for music. Visualizers and skins made your computer an art project.",
+    "author": "winamp_artist",
+    "year": 2000,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 111,
+    "type": "chat",
+    "content": "Chat acronyms were our secret language. ROFL, LMAO, BRB, GTG - we were linguistic innovators.",
+    "author": "chat_language_creator",
+    "year": 2002,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 112,
+    "type": "forum",
+    "content": "The first time we saw Google Earth was mind-blowing. Satellite view of our house? Pure magic.",
+    "author": "google_earth_pioneer",
+    "year": 2005,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 113,
+    "type": "blog",
+    "content": "Blog commenting was our social life. 200 comments on a post because we had nothing better to do.",
+    "author": "blog_social_butterfly",
+    "year": 2006,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 114,
+    "type": "meme",
+    "content": "Surprised Pikachu Face was our reaction to everything. The meme was more expressive than words.",
+    "author": "pikachu_reaction",
+    "year": 2018,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 115,
+    "type": "forum",
+    "content": "Downloading iTunes was revolutionary. One click and music was ours. Napster's evolution was complete.",
+    "author": "itunes_revolutionary",
+    "year": 2003,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 116,
+    "type": "tweet",
+    "content": "When Twitter was breaking news faster than CNN. Regular people with phones were the journalists.",
+    "author": "citizen_journalist",
+    "year": 2010,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 117,
+    "type": "email",
+    "content": "Email signatures with inspirational quotes were our daily motivation. 'The early bird catches the worm.'",
+    "author": "email_motivator",
+    "year": 2006,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 118,
+    "type": "blog",
+    "content": "Blog post tags were our organizational system. #music #life #thoughts - we were taxonomy experts.",
+    "author": "blog_taxonomist",
+    "year": 2007,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 119,
+    "type": "meme",
+    "content": "Expanding Brain memes were our intellectual journey. 4 panels of increasing 'wisdom' and smugness.",
+    "author": "expanding_brain_phd",
+    "year": 2017,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 120,
+    "type": "forum",
+    "content": "Downloading Steam was our gateway to gaming. Suddenly we had hundreds of games we didn't need.",
+    "author": "steam_gamer",
+    "year": 2005,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 121,
+    "type": "chat",
+    "content": "Chat timestamps were our memories. '11:47 PM' conversations that lasted until sunrise. Worth it.",
+    "author": "late_night_chatter",
+    "year": 2004,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 122,
+    "type": "forum",
+    "content": "The first time we searched Google Images was revolutionary. Pictures of everything at our fingertips.",
+    "author": "google_images_pioneer",
+    "year": 2001,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 123,
+    "type": "blog",
+    "content": "Blog post drafts were our creative process. 50 drafts of the perfect post that we never published.",
+    "author": "blog_perfectionist",
+    "year": 2006,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 124,
+    "type": "meme",
+    "content": "This is Where I'd Put My Meme If I Had One was our self-aware humor. Meta-memes before meta was cool.",
+    "author": "meta_meme_master",
+    "year": 2018,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 125,
+    "type": "forum",
+    "content": "Downloading RealPlayer was mandatory for videos. Then it became spyware. The internet's first betrayal.",
+    "author": "realplayer_betrayal",
+    "year": 2002,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 126,
+    "type": "tweet",
+    "content": "When Twitter was just text. No images, no videos, no gifs. Just pure thoughts in 140 characters.",
+    "author": "pure_text_twitter",
+    "year": 2007,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 127,
+    "type": "email",
+    "content": "Email newsletters were our subscriptions. Unsubscribing was a full-time job. The spam was relentless.",
+    "author": "newsletter_subscriber",
+    "year": 2005,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 128,
+    "type": "blog",
+    "content": "Blog post categories were our filing system. 'Personal' 'Tech' 'Life' - organizing our digital souls.",
+    "author": "blog_organizer",
+    "year": 2005,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 129,
+    "type": "meme",
+    "content": "Stonks was our economic education. Upward arrow, confused man, downward arrow. The market explained.",
+    "author": "stonks_economist",
+    "year": 2019,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 130,
+    "type": "forum",
+    "content": "Downloading QuickTime was required for every website. Then it crashed everything. RIP QuickTime.",
+    "author": "quicktime_victim",
+    "year": 2003,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 131,
+    "type": "chat",
+    "content": "Chat status messages were our moods. 'Away' 'Busy' 'Invisible' - we were digital method actors.",
+    "author": "status_method_actor",
+    "year": 2003,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 132,
+    "type": "forum",
+    "content": "The first time we saw a YouTube video embed was revolutionary. Videos on every website! The future!",
+    "author": "youtube_embed_pioneer",
+    "year": 2006,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 133,
+    "type": "blog",
+    "content": "Blog post permalinks were our vanity URLs. Perfect addresses for our perfect thoughts. Shareable wisdom.",
+    "author": "permalink_perfectionist",
+    "year": 2004,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 134,
+    "type": "meme",
+    "content": "Woman Screaming at Cat was our daily commute. Monday mornings personified in meme format.",
+    "author": "commute_memer",
+    "year": 2019,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 135,
+    "type": "forum",
+    "content": "Downloading WinZip was essential for files. .zip was our compression language. Everything was archived.",
+    "author": "winzip_archivist",
+    "year": 1999,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 136,
+    "type": "tweet",
+    "content": "When Twitter was full of puns and dad jokes. #firstworldproblems didn't exist. We were innocent.",
+    "author": "dad_joke_twitter",
+    "year": 2009,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 137,
+    "type": "email",
+    "content": "Email signatures with animated fireworks were celebrations. Birthdays, holidays, Tuesday - every day was special.",
+    "author": "email_celebrator",
+    "year": 2001,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 138,
+    "type": "blog",
+    "content": "Blog post excerpts were our teasers. Perfect 50-word summaries that made you click 'Read More' every time.",
+    "author": "blog_teaser_artist",
+    "year": 2006,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 139,
+    "type": "meme",
+    "content": "Change My Mind was our debate platform. Picard pointing at his head was intellectual discourse.",
+    "author": "change_my_mind_debater",
+    "year": 2018,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 140,
+    "type": "forum",
+    "content": "Downloading DivX was our rebellion. Pirated movies in half the space. The codec wars were real.",
+    "author": "divx_rebel",
+    "year": 2001,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 141,
+    "type": "chat",
+    "content": "Chat fonts and colors were our personal brands. Comic Sans in hot pink was a lifestyle choice.",
+    "author": "chat_font_fashionista",
+    "year": 2002,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 142,
+    "type": "forum",
+    "content": "The first time we saw Google Suggest was mind-reading. How did it know what we were thinking?",
+    "author": "google_suggest_psychic",
+    "year": 2004,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 143,
+    "type": "blog",
+    "content": "Blog post comments were our community. 100 replies to one comment because we were all lonely.",
+    "author": "blog_community_builder",
+    "year": 2005,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 144,
+    "type": "meme",
+    "content": "Drake Rejecting was our daily decision-making process. Left button bad, right button good. Simple.",
+    "author": "drake_choice_maker",
+    "year": 2016,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 145,
+    "type": "forum",
+    "content": "Downloading Acrobat Reader was mandatory for every website. Then it updated every 3 days forever.",
+    "author": "acrobat_update_victim",
+    "year": 2000,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 146,
+    "type": "tweet",
+    "content": "When Twitter was just friends sharing thoughts. No brands, no ads, no algorithms. Just pure connection.",
+    "author": "connection_twitter",
+    "year": 2008,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 147,
+    "type": "email",
+    "content": "Email signatures with company logos were professional. 10MB signatures for 1KB emails. Worth it.",
+    "author": "professional_emailer",
+    "year": 2003,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 148,
+    "type": "blog",
+    "content": "Blog post archives were our time machines. 'Posts from October 2005' brought back simpler times.",
+    "author": "blog_time_traveler",
+    "year": 2006,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 149,
+    "type": "meme",
+    "content": "Roll Safe was our excuse generator. 'Can't fail if you don't try' was our life philosophy.",
+    "author": "roll_safe_philosopher",
+    "year": 2017,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 150,
+    "type": "forum",
+    "content": "Downloading Java was required for every website. Then it became a security nightmare. RIP Java.",
+    "author": "java_security_victim",
+    "year": 2002,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 151,
+    "type": "chat",
+    "content": "Chat auto-responses were our productivity tools. 'I'm away but will respond when I return' - automated friendship.",
+    "author": "auto_response_friend",
+    "year": 2004,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 152,
+    "type": "forum",
+    "content": "The first time we saw Google Maps was revolutionary. Street view of anywhere? We were explorers.",
+    "author": "google_maps_explorer",
+    "year": 2005,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 153,
+    "type": "blog",
+    "content": "Blog post syndication was our reach. RSS feeds spread our thoughts to the digital universe.",
+    "author": "rss_syndicator",
+    "year": 2005,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 154,
+    "type": "meme",
+    "content": "Distracted Girlfriend was our attention span. Squirrel! The meme explained our entire existence.",
+    "author": "attention_span_memer",
+    "year": 2017,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 155,
+    "type": "forum",
+    "content": "Downloading Flash Player was mandatory for every website. Then it crashed everything. Adobe's gift.",
+    "author": "flash_crash_victim",
+    "year": 2003,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 156,
+    "type": "tweet",
+    "content": "When Twitter was just breaking news from citizens. No verification, no fact-checking, just raw truth.",
+    "author": "citizen_news_reporter",
+    "year": 2010,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 157,
+    "type": "email",
+    "content": "Email signatures with inspirational photos were our motivation. Mountains, sunsets, and wise quotes.",
+    "author": "email_inspirer",
+    "year": 2006,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 158,
+    "type": "blog",
+    "content": "Blog post scheduling was our time management. Publishing at midnight made us seem mysterious and cool.",
+    "author": "blog_time_manager",
+    "year": 2007,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 159,
+    "type": "meme",
+    "content": "This is Fine was our work environment. Coffee in hand, office on fire, thumbs up. Relatable AF.",
+    "author": "work_environment_memer",
+    "year": 2016,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 160,
+    "type": "forum",
+    "content": "Downloading Shockwave was required for games. Then it became malware. The internet's second betrayal.",
+    "author": "shockwave_betrayal",
+    "year": 2001,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 161,
+    "type": "chat",
+    "content": "Chat sound effects were our notifications. 'Ding!' meant message, 'Buzz!' meant spam, 'Click!' meant friend.",
+    "author": "chat_sound_designer",
+    "year": 2003,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 162,
+    "type": "forum",
+    "content": "The first time we saw Google Translate was magical. 'Bonjour' to 'Hello' - breaking language barriers.",
+    "author": "google_translate_magician",
+    "year": 2006,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 163,
+    "type": "blog",
+    "content": "Blog post analytics were our dopamine hits. 50 visitors felt like winning the internet lottery.",
+    "author": "blog_analytics_addict",
+    "year": 2006,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 164,
+    "type": "meme",
+    "content": "Exploiting the meme was our meta-commentary. Self-aware humor about our self-aware humor. Infinite loop.",
+    "author": "meta_meme_exploiter",
+    "year": 2018,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 165,
+    "type": "forum",
+    "content": "Downloading ActiveX was required for banking. Then it became spyware. Microsoft's gift to security.",
+    "author": "activex_security_victim",
+    "year": 2002,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 166,
+    "type": "tweet",
+    "content": "When Twitter was just conversations. No threads, no spaces, no fleets. Just pure back-and-forth dialogue.",
+    "author": "conversation_twitter",
+    "year": 2008,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 167,
+    "type": "email",
+    "content": "Email signatures with animated hearts were our love language. Digital affection in .gif format.",
+    "author": "email_romantic",
+    "year": 2001,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 168,
+    "type": "blog",
+    "content": "Blog post categories were our personality types. 'Tech' for smart, 'Life' for deep, 'Fun' for relatable.",
+    "author": "blog_personality_test",
+    "year": 2005,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 169,
+    "type": "meme",
+    "content": "Stonks was our economic philosophy. Up arrow for good, down arrow for bad. The stock market explained.",
+    "author": "stonks_philosopher",
+    "year": 2019,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 170,
+    "type": "forum",
+    "content": "Downloading Silverlight was required for Netflix. Then it became obsolete. Microsoft's third gift.",
+    "author": "silverlight_obsolete",
+    "year": 2007,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 171,
+    "type": "chat",
+    "content": "Chat status icons were our emotions. Green for happy, yellow for busy, red for do not disturb.",
+    "author": "chat_emotion_reader",
+    "year": 2003,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 172,
+    "type": "forum",
+    "content": "The first time we saw Google News was revolutionary. All the news, organized by algorithm. The future!",
+    "author": "google_news_pioneer",
+    "year": 2002,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 173,
+    "type": "blog",
+    "content": "Blog post tags were our social media before social media. #music #life #thoughts - our digital identity.",
+    "author": "blog_social_media",
+    "year": 2006,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 174,
+    "type": "meme",
+    "content": "Change My Mind was our intellectual debate. Pointing at our head was our argumentative stance.",
+    "author": "intellectual_debater",
+    "year": 2018,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 175,
+    "type": "forum",
+    "content": "Downloading QuickTime was required for videos. Then it became bloatware. Apple's gift to our hard drives.",
+    "author": "quicktime_bloatware",
+    "year": 2003,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 176,
+    "type": "tweet",
+    "content": "When Twitter was just breaking news from regular people. No verification badges, just raw information.",
+    "author": "raw_news_twitter",
+    "year": 2010,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 177,
+    "type": "email",
+    "content": "Email signatures with company disclaimers were our legal protection. 'This email may contain... blah blah blah'",
+    "author": "legal_email_disclaimer",
+    "year": 2005,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 178,
+    "type": "blog",
+    "content": "Blog post archives were our digital library. 'Posts from 2005' brought back the golden age of blogging.",
+    "author": "digital_library_curator",
+    "year": 2006,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 179,
+    "type": "meme",
+    "content": "Roll Safe was our excuse philosophy. 'Can't fail if you don't try' was our approach to life challenges.",
+    "author": "life_excuse_philosopher",
+    "year": 2017,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 180,
+    "type": "forum",
+    "content": "Downloading Java updates was our monthly ritual. 'Java Update Available' - click, wait, restart, repeat.",
+    "author": "java_update_ritual",
+    "year": 2004,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 181,
+    "type": "chat",
+    "content": "Chat auto-away messages were our digital alibis. 'I'm away but will respond' - automated social grace.",
+    "author": "digital_alibi_creator",
+    "year": 2004,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 182,
+    "type": "forum",
+    "content": "The first time we saw Google Images search was revolutionary. Pictures of everything, searchable by keyword.",
+    "author": "image_search_revolution",
+    "year": 2001,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 183,
+    "type": "blog",
+    "content": "Blog post drafts were our creative process. 50 unpublished posts for every one we actually shared.",
+    "author": "creative_process_observer",
+    "year": 2006,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 184,
+    "type": "meme",
+    "content": "Distracted Boyfriend was our relationship status. The meme captured our eternal wandering eye.",
+    "author": "relationship_status_memer",
+    "year": 2017,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 185,
+    "type": "forum",
+    "content": "Downloading Flash was required for websites. Then it became a security nightmare. Adobe's legacy.",
+    "author": "flash_security_nightmare",
+    "year": 2003,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 186,
+    "type": "tweet",
+    "content": "When Twitter was just thoughts and conversations. No ads, no algorithms, no verification. Pure connection.",
+    "author": "pure_connection_twitter",
+    "year": 2008,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 187,
+    "type": "email",
+    "content": "Email signatures with vacation responders were our digital out-of-office. 'I'm unavailable until... enjoying life!'",
+    "author": "digital_vacationer",
+    "year": 2005,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 188,
+    "type": "blog",
+    "content": "Blog post permalinks were our vanity URLs. Perfect addresses for our perfect thoughts. Digital immortality.",
+    "author": "digital_immortal",
+    "year": 2005,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 189,
+    "type": "meme",
+    "content": "This is Where I'd Put My Meme If I Had One was our self-aware humor. Meta-commentary on meme culture.",
+    "author": "meta_commentary_expert",
+    "year": 2018,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 190,
+    "type": "forum",
+    "content": "Downloading RealPlayer was required for media. Then it became spyware. The internet's third betrayal.",
+    "author": "realplayer_spyware",
+    "year": 2002,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 191,
+    "type": "chat",
+    "content": "Chat custom sounds were our personalization. 'Ding!' for friends, 'Buzz!' for strangers, 'Click!' for bots.",
+    "author": "personalization_enthusiast",
+    "year": 2003,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 192,
+    "type": "forum",
+    "content": "The first time we saw Google Scholar was academic. Research papers at our fingertips. Knowledge democratized.",
+    "author": "academic_researcher",
+    "year": 2004,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 193,
+    "type": "blog",
+    "content": "Blog post excerpts were our teasers. Perfect 100-word summaries that made you want to read more every time.",
+    "author": "blog_teaser_expert",
+    "year": 2006,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 194,
+    "type": "meme",
+    "content": "Drake Approving was our daily affirmation. Left button bad, right button good. Simple life wisdom.",
+    "author": "life_wisdom_memer",
+    "year": 2016,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 195,
+    "type": "forum",
+    "content": "Downloading Acrobat updates was our weekly chore. 'Acrobat Update Available' - download, install, restart, repeat.",
+    "author": "acrobat_update_chore",
+    "year": 2001,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 196,
+    "type": "tweet",
+    "content": "When Twitter was just breaking news from citizens. No algorithms, no verification, just raw information sharing.",
+    "author": "citizen_information_sharing",
+    "year": 2010,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 197,
+    "type": "email",
+    "content": "Email signatures with legal disclaimers were our corporate armor. 'This email may contain confidential information...'",
+    "author": "corporate_armor_wearer",
+    "year": 2006,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 198,
+    "type": "blog",
+    "content": "Blog post categories were our digital filing system. 'Personal' 'Tech' 'Life' - organizing our online souls.",
+    "author": "digital_filing_expert",
+    "year": 2005,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 199,
+    "type": "meme",
+    "content": "Stonks was our economic education. Up arrow for profit, down arrow for loss. The market in meme format.",
+    "author": "economic_education_memer",
+    "year": 2019,
+    "corruptionLevel": 0,
+    "saved": false
+  },
+  {
+    "id": 200,
+    "type": "forum",
+    "content": "Downloading browser toolbars was our customization. 15 toolbars for 15 different websites. Personalized internet.",
+    "author": "browser_customization_expert",
+    "year": 2004,
+    "corruptionLevel": 0,
+    "saved": false
+  }
+]
